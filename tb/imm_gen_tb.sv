@@ -45,7 +45,7 @@ initial begin
     check(32'hFE52_1B23, 32'hFFFF_FFF6, "S-Type Negative Store Half Test: sw x5, -10(x4)"); //Binary of Instruction: 1111 1110 0101 0010 0001 1011 0010 0011
     check(32'h0231_0923, 32'h0000_0032,"S-Type Store Byte Test: sb x3, 50(x2)"); 
 
-    //B-Type - imm[12], imm[11], imm[10:5], imm[4:1]
+    //B-Type - imm[12], imm[11], imm[10:5], imm[4:1] (Test all branch instructions)
     check(32'h0053_0463, 32'h0000_0008,"B-Type Branch Equal Test: beq x6, x5, 8");
 
     //J-Type - imm[20], imm[10:1], imm[11],imm[19:12],imm[1]

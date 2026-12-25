@@ -8,7 +8,8 @@ The 10 instructions are ADD, SUB, SLL, SLT, SLTU, XOR, SRL, SRA, OR, and AND.
 
 module alu(input logic [31:0] rs1, rs2, //Two inputs
            input logic [3:0] control,   //Control signal to determine opcode operation, funct3 + bit 5 of funct7
-           output logic [31:0] alu_res  //the result 
+           output logic [31:0] alu_res, //the result 
+           output logic zero //used for BEQ right now
            ); 
 
         always_comb
@@ -25,5 +26,7 @@ module alu(input logic [31:0] rs1, rs2, //Two inputs
             4'b0111: alu_res = rs1 & rs2; //AND operation
             default: alu_res = 32'd0; //The default case in this scenario will always be zero, works with Verilator
             endcase 
+
+            assign zero = (alu_res == 32'd0);
 endmodule
 

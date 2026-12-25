@@ -1,6 +1,6 @@
 /**************************************************************************************
 Name: Sami Aljabery
-File: regfile.v
+File: regfile.sv
 Date: 12/03/2026
 Description: This file contains an array of 32 general purpose registers responsible
 for holding the instructions required for RISC-V. There is two read ports and one 
